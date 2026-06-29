@@ -1,0 +1,39 @@
+:root {
+  --bs-primary: #2c3e50;
+  --bs-primary-rgb: 44, 62, 80;
+  --bs-body-color: #333;
+  --bs-body-bg: #f7f8fa;
+  --bs-border-color: #e3e5e8;
+}
+
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bs-body-bg);
+}
+
+.app-container {
+  max-width: 640px;
+  margin: 60px auto;
+  padding: 32px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.app-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 24px;
+  letter-spacing: -0.3px;
+}
+
+.list-group-item {
+  border: none;
+  border-bottom: 1px solid #f0f1f3;
+  padding: 14px 4px;
+}
+
+.list-group-item:last-child {
+  border-bottom: none;
+}
